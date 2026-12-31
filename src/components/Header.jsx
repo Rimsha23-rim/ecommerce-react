@@ -6,7 +6,7 @@ function Header(props) {
    className="logo-img" />
 
       <nav>
-        <a href="#">Home</a>
+        <a href="/">Home</a>
         <a href="#clothing">Product</a>
         <a href="#categories">Categories</a>
         <a href="#footer">Contact</a>
